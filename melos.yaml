@@ -1,0 +1,58 @@
+name: twende_mobile
+repository: https://github.com/Alwatan/twende-mobile
+
+packages:
+  - packages/**
+
+command:
+  bootstrap:
+    usePubspecOverrides: true
+
+scripts:
+  analyze:
+    run: dart analyze --fatal-infos
+    exec:
+      concurrency: 1
+    description: Run dart analyze in all packages
+
+  format:
+    run: dart format --set-exit-if-changed .
+    description: Check formatting in all packages
+
+  test:
+    run: flutter test
+    exec:
+      concurrency: 1
+    packageFilters:
+      flutter: true
+    description: Run tests in all packages
+
+  test:unit:
+    run: flutter test test/unit/
+    exec:
+      concurrency: 1
+    packageFilters:
+      flutter: true
+    description: Run unit tests only
+
+  test:integration:
+    run: flutter test test/integration/
+    exec:
+      concurrency: 1
+    packageFilters:
+      flutter: true
+    description: Run integration tests only
+
+  build_runner:
+    run: dart run build_runner build --delete-conflicting-outputs
+    exec:
+      concurrency: 1
+    packageFilters:
+      dependsOn: build_runner
+    description: Run code generation in all packages
+
+  clean:
+    run: flutter clean
+    exec:
+      concurrency: 3
+    description: Clean all packages
