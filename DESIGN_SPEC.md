@@ -16,7 +16,7 @@ Kenya and Uganda. It offers three services:
 3. **Cargo** — pre-booked freight transport (tuk-tuks, trucks)
 
 **Primary market:** Dar es Salaam, Tanzania
-**Languages:** Swahili (primary), English
+**Languages:** English (primary), Swahili
 **Currency:** Tanzanian Shilling (TSh) — no decimals (TSh 3,500 not TSh 3,500.00)
 **Payment:** Cash only (no digital payment from riders)
 

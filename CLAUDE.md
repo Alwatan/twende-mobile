@@ -361,7 +361,7 @@ Store the style JSON in `twende_core/assets/map_style.json`. Both apps use the s
 
 ### Setup
 
-Swahili (`sw`) + English (`en`) from day one using Flutter's `intl` package with ARB files.
+English (`en`, primary) + Swahili (`sw`) from day one using Flutter's `intl` package with ARB files.
 
 ```
 twende_core/lib/src/l10n/
@@ -379,7 +379,7 @@ Text(context.l10n.fareAmount(3500))     // "TSh 3,500" or "TZS 3,500"
 
 ### Rules
 
-- **English is the fallback** — if a Swahili key is missing, English is shown
+- **English is the primary language** — Swahili is the secondary locale
 - **All user-facing strings in ARB files** — never hardcode strings in widgets
 - **ARB files live in twende_core** — shared by both apps
 - **App-specific strings** (e.g. driver-only labels) go in the app's own ARB files
